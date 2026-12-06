@@ -16,15 +16,16 @@
       "showlegend": false,
       "text": {
         "dtype": "f8",
-        "bdata": "UrgehetRBkA="
+        "bdata": "UrgehetRBkBmZmZmZmYGQA=="
       },
       "x": [
-        "2026-11-22T19:15:02.019818000"
+        "2026-11-22T19:15:02.019818000",
+        "2026-12-06T20:06:05.212613000"
       ],
       "xaxis": "x",
       "y": {
         "dtype": "f8",
-        "bdata": "UrgehetRBkA="
+        "bdata": "UrgehetRBkBmZmZmZmYGQA=="
       },
       "yaxis": "y",
       "type": "scatter",
