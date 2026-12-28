@@ -16,7 +16,7 @@
       "showlegend": false,
       "text": {
         "dtype": "f8",
-        "bdata": "H4XrUbgeEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAK16NwPQoQQArXo3A9ChBACtejcD0KEEAK16NwPQoQQA=="
+        "bdata": "H4XrUbgeEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAK16NwPQoQQArXo3A9ChBACtejcD0KEEAK16NwPQoQQArXo3A9ChBA"
       },
       "x": [
         "2026-10-30T17:52:17.848427000",
@@ -29,12 +29,13 @@
         "2026-12-19T04:30:48.324554000",
         "2026-12-20T17:01:41.850513000",
         "2026-12-21T04:46:13.918124000",
-        "2026-12-21T20:56:31.788763000"
+        "2026-12-21T20:56:31.788763000",
+        "2026-12-28T22:10:07.428753000"
       ],
       "xaxis": "x",
       "y": {
         "dtype": "f8",
-        "bdata": "H4XrUbgeEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAK16NwPQoQQArXo3A9ChBACtejcD0KEEAK16NwPQoQQA=="
+        "bdata": "H4XrUbgeEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAUrkfhehQQQBSuR+F6FBBAFK5H4XoUEEAK16NwPQoQQArXo3A9ChBACtejcD0KEEAK16NwPQoQQArXo3A9ChBA"
       },
       "yaxis": "y",
       "type": "scatter",
