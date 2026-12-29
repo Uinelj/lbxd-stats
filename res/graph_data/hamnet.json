@@ -16,18 +16,19 @@
       "showlegend": false,
       "text": {
         "dtype": "f8",
-        "bdata": "zczMzMzMEEDNzMzMzMwQQM3MzMzMzBBAzczMzMzMEEA="
+        "bdata": "zczMzMzMEEDNzMzMzMwQQM3MzMzMzBBAzczMzMzMEEDNzMzMzMwQQA=="
       },
       "x": [
         "2026-12-03T14:46:15.234507000",
         "2026-12-06T06:38:31.006324000",
         "2026-12-11T05:33:35.876317000",
-        "2026-12-27T04:57:42.445503000"
+        "2026-12-27T04:57:42.445503000",
+        "2026-12-29T19:47:24.544558000"
       ],
       "xaxis": "x",
       "y": {
         "dtype": "f8",
-        "bdata": "zczMzMzMEEDNzMzMzMwQQM3MzMzMzBBAzczMzMzMEEA="
+        "bdata": "zczMzMzMEEDNzMzMzMwQQM3MzMzMzBBAzczMzMzMEEDNzMzMzMwQQA=="
       },
       "yaxis": "y",
       "type": "scatter",
