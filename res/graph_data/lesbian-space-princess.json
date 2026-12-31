@@ -16,16 +16,17 @@
       "showlegend": false,
       "text": {
         "dtype": "f8",
-        "bdata": "KVyPwvUoAkApXI\u002fC9SgCQA=="
+        "bdata": "KVyPwvUoAkApXI\u002fC9SgCQBSuR+F6FAJA"
       },
       "x": [
         "2026-12-16T20:54:25.250460000",
-        "2026-12-17T17:47:56.984153000"
+        "2026-12-17T17:47:56.984153000",
+        "2026-12-31T05:38:59.823132000"
       ],
       "xaxis": "x",
       "y": {
         "dtype": "f8",
-        "bdata": "KVyPwvUoAkApXI\u002fC9SgCQA=="
+        "bdata": "KVyPwvUoAkApXI\u002fC9SgCQBSuR+F6FAJA"
       },
       "yaxis": "y",
       "type": "scatter",
